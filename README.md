@@ -3,7 +3,7 @@
 Transformo dado geográfico em decisão para governos. Aqui no GitHub trabalho em duas frentes:
 
 **Dado e território:**
-Governança de dados geográficos, análise territorial e dados abertos, com foco em cidades.
+Governança de dados geográficos, processos e análises territoriais, com foco em cidades.
 
 **Cartografia e sistemas**
 Cartas técnicas e autorais e os sistemas do Folhetim Geográfico.
