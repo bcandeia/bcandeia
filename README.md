@@ -1,12 +1,13 @@
 ### Olá, sou Bruna Candeia 👋
 
-Analista de dados com uma especialização pouco comum: uso inteligência geoespacial para responder perguntas de negócio como "onde", "por qual rota" e "com qual prioridade", perguntas centrais para logística e operações.
+Transformo dado geográfico em decisão para governos. Aqui no GitHub trabalho em duas frentes:
 
-Minha trajetória começou no geoprocessamento, passou por pesquisa aplicada em modelagem de dados complexos, e hoje venho migrando cada vez mais para a ponte entre dado técnico e decisão de negócio.
+##Dado e território
+Governança de dados geográficos, análise territorial e dados abertos, com foco em cidades pequenas do Nordeste. Exemplo: [geocodebr: comparação em municípios pequenos](link do repositório).
 
-- Atualmente aplicando Python e SQL a problemas de roteirização, geomarketing e análise territorial
-- Migrando meus projetos de ferramentas proprietárias (ArcGIS) para stack open-source
-- Interesse em dados aplicados a logística e última milha, com foco em otimização de rotas e expansão territorial
-- Contato: [LinkedIn](https://www.linkedin.com/in/bcandeia/)
+##Cartografia e sistemas
+Cartas técnicas e autorais e os sistemas do Folhetim Geográfico.
 
-**🛠️ Stack:** Python · SQL · Pandas · GeoPandas · Power BI · PostgreSQL/PostGIS
+**🛠️ Stack:** Python · SQL · Pandas · GeoPandas · PostgreSQL/PostGIS · ArcGIS · QGIS
+
+Contato: [LinkedIn](https://www.linkedin.com/in/bcandeia/)
